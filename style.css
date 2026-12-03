@@ -1,0 +1,360 @@
+/* Stylesheet.css */
+@font-face {
+  font-family: 'rollerCoaster'; /* set name */
+  src: url(RollerCoaster.woff); /* url of the font */
+}
+
+header {
+  background-color: #070061;
+  text-align: center;
+  padding: 3px;
+  color:#ffffff;
+}
+
+body {
+  background-color: #c7b6dd;
+  text-align: center;
+  margin: 0;
+}
+h1.head{
+  color: #ffffff;
+}
+h1 {
+  font-family: 'rollerCoaster'; /* use font */
+  color: #000000;
+  text-align: center;
+  font-size: 60px;
+}
+
+h2{
+    font-family: 'Times New Roman'; /* use font */
+    color:#000000;
+    font-size: 35px;
+}
+
+h2.subheading {
+  background-color: grey;
+  padding: 10px;
+}
+
+h3 {
+  font-family: 'Times New Roman'; /* use font */
+  color:rgb(158, 12, 12);
+  font-size: 30px;
+}
+
+p {
+  font-family: 'Verdana'; /* use font */
+  font-size: 20px;
+  line-height: 1.6;
+  padding: 5px;
+}
+
+li {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+  font-size: 20px;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Style the topnav */
+ul.topnav {
+  padding: 12px;
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding:0;
+  background-color: #333333;
+}
+
+/* Style links in topnav */
+ul.topnav li a {
+  display: block;
+  color: #f1f1f1;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+ul.topnav li a:hover {
+  background-color: #dddddd;
+  color: black;
+}
+
+/* Style the navigation menu */
+.navbar {
+  width: 100%;
+  background-color: #555;
+  overflow: auto;
+}
+
+/* Navigation links */
+.navbar a {
+  float: left;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  width: 23.42%; /* Four equal-width links. If you have two links, use 50%, and 33.33% for three links, etc.. */
+  text-align: center; /* If you want the text to be centered */
+}
+
+/* Add a background color on mouse-over */
+.navbar a:hover {
+  background-color: #000;
+}
+
+/* Style the current/active link */
+.navbar a.active {
+  background-color: #04AA6D;
+}
+
+
+
+/* Add responsiveness - on screens less than 500px, make the navigation links appear on top of each other, instead of next to each other */
+@media screen and (max-width: 600px) {
+  .navbar a, .navbar input[type=text] {
+    float: none;
+    display: block;
+    width: 100%;
+    text-align: left; /* If you want the text to be left-aligned on small screens */
+  }
+}
+
+.footer {
+  width: 100%;
+  height: 175px;
+  background-color: #ed6060;
+  padding: 3px;
+  position: relative;
+}
+  .footer p { 
+  font-family: 'Times New Roman'; /* use font */
+  font-size: 30px;
+  line-height: 1.6;
+  padding-bottom: 5px;
+  color: #ffffff;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 75%;
+    transform: translate(-75%, -50%);
+    }
+  .footer a {
+  font-family: 'Times New Roman'; /* use font */
+  font-size: 30px;
+  line-height: 1.6;
+  padding-bottom: 5px;
+  color: #ffffff;
+  text-decoration: none;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-25%, -50%);
+  }
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  .footer img {
+    max-height: 175px;
+    outline: none;
+    align-self: center;
+    display: block;
+    padding: 10px;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+img {
+  display: block;
+  max-width: 75%;
+  height: auto;
+  outline-style: solid;
+  margin-top: 20px;
+}
+img.header {
+  display: inline-block;
+  max-width: 50%;
+  height: auto;
+  outline-style: solid;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+img.container {
+  align-items:left;
+  display: inline-block;
+  max-width: 100%;
+}
+
+div.container {
+  text-align: right;
+  column-count: 3;
+  outline-style: solid;
+  margin: 20px;
+  font-size: 45px;
+  padding: 10px;
+}
+div.image {
+  outline-style: solid;
+  font-size: 45px;
+  padding: 10px;
+}
+a.container {
+  margin: 20px;
+  font-size: 45px;
+}
+
+section.simple {
+  display: block;
+  outline-style: solid;
+  margin-bottom: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+section {
+  display: block;
+  outline-style: solid;
+  column-count: 2;
+  margin-bottom: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+details.tags {
+  display: block;
+  outline-style: solid;
+  background-color: grey;
+  text-align: left;
+  font-family: 'Times New Roman'; /* use font */
+  font-size: 25px;
+  padding: 10px;
+}
+
+summary{
+  background-color: grey;
+  padding: 10px;
+  color:black;
+  padding: 10px;
+  font-size: 25px;
+}
+
+dl{
+ list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font-size: 20px;
+}
+
+dd{
+  list-style-type: none;
+  display: inline;
+  margin: 2px;
+  font-size: 20px;
+  outline-style: dashed;
+  outline-width: 2px;
+}
+
+
+#mySearch {
+  float: right;
+  width: 300px;
+  padding: 6px;
+  border: solid;
+  margin-top: 8px;
+  margin-right: 16px;
+  font-size: 20px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'%3E%3C/line%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  background-size: 1.2rem;
+  padding-left: 2.5rem;
+}
+
+#myMenu {
+  clear:right;
+  float: right;
+  list-style-type: none;
+  padding: 12px;
+  width: 300px;
+}
+
+#myMenu li a {
+  float: right;
+  text-decoration: none;
+  background-color: #b0b0b0;
+  color: black;
+  display: block;
+  width: 300px;
+}
+
+#myMenu li a:hover {
+  background-color: #070061;
+  color:#FFFFFF;
+  font-size:110%;
+  width: 300px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Create a column layout with Flexbox */
+.row {
+  display: flex;
+}
+
+/* Left column (menu) */
+.left {
+  flex: 65%;
+  padding: 15px;
+}
+
+.left h2 {
+  padding-left: 8px;
+}
+
+/* Right column (page content) */
+.right {
+  flex: 35%;
+  padding: 15px;
+}
+
+/* Create a 50/50 column layout with Flexbox */
+.half-row {
+  display: flex;
+}
+
+/* Left column (menu) */
+.half-left {
+  flex: 50%;
+  padding: 15px;
+}
+
+.half-left h2 {
+  padding-left: 8px;
+}
+
+/* Right column (page content) */
+.half-right {
+  flex: 50%;
+  padding: 15px;
+}
