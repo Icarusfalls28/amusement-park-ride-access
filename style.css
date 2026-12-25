@@ -56,7 +56,7 @@ li {
 }
 
 a {
-  color: blue;
+  color:inherit;
   text-decoration: none;
   font-size: 20px;
 }
@@ -203,22 +203,18 @@ img.container {
   max-width: 100%;
 }
 
-div.container {
-  text-align: right;
-  column-count: 3;
+.container {
+  display: block;
+  text-align: center;
+  column-count: 2;
   outline-style: solid;
   margin: 20px;
   font-size: 45px;
-  padding: 10px;
+  background-color: #6660c4;
 }
-div.image {
-  outline-style: solid;
-  font-size: 45px;
-  padding: 10px;
-}
-a.container {
-  margin: 20px;
-  font-size: 45px;
+
+.container a:hover {
+  background-color: #ccc;
 }
 
 section.simple {
