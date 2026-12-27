@@ -206,6 +206,7 @@ img.container {
 .container {
   display: block;
   text-align: center;
+  align-items: center;
   column-count: 2;
   outline-style: solid;
   margin: 20px;
