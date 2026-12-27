@@ -46,11 +46,17 @@ h3 {
 h4{
   position: relative;
   top: 20%;
+  color: #000000;
+  font-family: 'Times New Roman';
+  font-size: 30px;
 }
 
 h3.center {
   top: 25%;
   position: relative;
+  font-family: 'rollerCoaster'; /* use font */
+  color: #000000;
+  font-size: 45px;
 }
 
 p {
