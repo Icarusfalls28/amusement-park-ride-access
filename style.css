@@ -43,6 +43,16 @@ h3 {
   font-size: 30px;
 }
 
+h4{
+  position: relative;
+  top: 20%;
+}
+
+h3.center {
+  top: 25%;
+  position: relative;
+}
+
 p {
   font-family: 'Verdana'; /* use font */
   font-size: 20px;
